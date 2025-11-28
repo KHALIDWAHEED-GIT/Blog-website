@@ -1,0 +1,320 @@
+
+.header{
+    display: flex;
+   justify-content:center;
+    gap: 900px;
+}
+
+.container{
+    background-color: #FFF9EB;
+    
+}
+
+.child1{
+   display: flex;
+   justify-content:center; 
+   color: yellowgreen;
+   
+}
+
+.child2{
+    display: flex;
+   justify-content:center;
+}
+
+.parent1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.option1{
+    color: black;
+    background-color: white;
+    border-radius: 10px;
+    
+    
+}
+
+.option2{
+    color: black;
+    background-color: white;
+    border-radius: 10px;
+}
+.parent2{
+     display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.but1{
+    background-color: yellow;
+    color: black;
+    border-radius: 20px;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    
+}
+
+.parent3{
+     display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.parent4{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+    align-items: center;
+    background-color: yellow;
+    border-radius: 20px;
+}
+
+.but2{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    
+}
+
+.but3{
+    background-color:white;
+    color: black;
+    border-radius: 20px;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    
+}
+
+.parent5{
+    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+    align-items: center;
+    background-color: black;
+    border-radius: 20px;
+
+}
+
+.ptext{
+ color: yellow;
+}
+
+.htext{
+    color: white;
+}
+
+.parent6{
+    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+
+}
+
+.lline{
+    display: flex;
+    justify-content: left;
+    gap: 20px
+
+}
+
+.option3{
+    background-color: yellow;
+   height: 50px;
+   border-radius: 20px;
+   align-items: center;
+   display: flex;
+   justify-content: center;
+    
+    
+}
+
+.parent7{
+    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+
+
+}
+
+.parent8{
+    margin-left: 480px;
+   
+}
+
+.box1{
+    background-color: white;
+      height: 150px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+       justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.boxes{
+    
+    
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.box2{
+    background-color: white;
+    height: 80px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+       justify-content: center;
+    display: flex;
+    align-items: center;
+   
+}.box3{
+    background-color: white;
+    height: 80px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+        justify-content: center;
+    display: flex;
+    align-items: center;
+   
+   
+}.box4{
+    background-color: white;
+    height: 80px;
+    width: 700px;
+    margin: 20px;   
+    border-radius: 30px;
+      justify-content: center;
+    display: flex;
+    align-items: center;
+   
+   
+}.box5{
+    background-color: white;
+    height: 80px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+        justify-content: center;
+    display: flex;
+    align-items: center;
+   
+}.box6{
+    background-color: white;
+   height: 80px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+        justify-content: center;
+    display: flex;
+    align-items: center;
+   
+}.box7{
+    background-color: white;
+   height: 80px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+   
+}
+
+.but4{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    
+}
+
+.parent9{
+    display: flex;
+    justify-content: center;
+    gap: 350px;
+    background-color: black;
+    color: white;
+    align-items: center;
+}
+
+.parent9{
+    display: flex;
+    
+    gap: 400px;
+    background-color: black;
+    color: white;
+    
+}
+
+
+.parent10{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    background-color: black;
+    color: white;
+}
+
+
+
+    /* 💻 Large Screens (1024px – 1250px) */
+@media only screen and (min-width: 1024px) and (max-width: 1250px) {
+  
+
+}
+
+/* 📱 Tablet & Small Laptops (Up to 1023px) */
+@media only screen and (max-width: 1023px) {
+
+}
+
+/* 📱 Tablet Portrait (Up to 767p x) */
+@media only screen and (max-width: 767px) {
+
+}
+
+/* 📱 Mobile Large (Up to 730px) */
+@media only screen and (max-width: 730px) {
+
+}
+
+@media only screen and (max-width: 519px) {
+ 
+}
+
+/* 📱 Mobile Small (Up to 410px) */
+@media only screen and (max-width: 410px) {
+}
+
+/* 📱 Extra Small Mobile (Up to 370px) */
+@media only screen and (max-width: 370px) {
+}
